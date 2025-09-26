@@ -1,0 +1,1 @@
+using BookShop as service from '../../srv/service';

@@ -1,0 +1,41 @@
+<mvc:View xmlns:cards="sap.f.cards" controllerName="bookshop.controller.Bookshop"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="Bookshop Management">
+    <headerContent>
+    <Button text="Add Book" type="Emphasized" press=".onAddBookPress"></Button>
+    </headerContent>
+    <content>
+    <Table id="bookstable" items="{/Books}" >
+    <headerToolbar>
+    <Toolbar >
+    <Title text="Book Library" level="H2"></Title>
+    <ToolbarSpacer ></ToolbarSpacer>
+    </Toolbar>
+    </headerToolbar>
+    <columns>
+    <Column ><Text text="ID"/></Column>
+    <Column ><Text text="Title"/></Column>
+    <Column ><Text text="Author"/></Column>
+    <Column ><Text text="Stock"/></Column>
+    <Column ><Text text="Action"/></Column>
+    </columns>
+    <items>
+    <ColumnListItem >
+    <cells>
+    <Text text="{ID}"></Text>
+    <Text text="{title}"></Text>
+    <Text text="{author}"></Text>
+    <Text text="{stock}"></Text>
+    <HBox >
+    <Button icon="sap-icon://edit" press=".onUpdateStock"></Button>
+    <Button icon="sap-icon://delete" press=".oDeleteStock"></Button>
+    </HBox>
+    </cells>
+    </ColumnListItem>
+    </items>
+    </Table>
+    </content>
+
+    </Page>
+</mvc:View>
